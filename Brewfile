@@ -6,6 +6,9 @@ brew "mise"
 cask "ghostty"
 #cask "spotify"
 #cask "raycast"
+cask "whisky"  # gaming
+cask "zen-browser"
+cask "discord"
 
 # fonts
 cask "font-jetbrains-mono"

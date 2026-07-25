@@ -18,3 +18,6 @@ set -gx MISE_ACTIVATE_AGGRESSIVE 1
 mise activate fish | source
 
 set -gx JIRA_TOKEN $(security find-generic-password -s "dx-jira-token" -w)
+
+# Added by LM Studio CLI (lms)
+set -gx PATH $PATH /Users/standag/.lmstudio/bin
