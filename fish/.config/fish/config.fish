@@ -10,6 +10,9 @@ fish_add_path -a ~/.rd/bin
 # uv tools
 fish_add_path -a ~/.local/bin
 
+# go tools (e.g. setec)
+fish_add_path -a ~/go/bin
+
 zoxide init fish | source
 starship init fish | source
 fzf --fish | source
