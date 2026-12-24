@@ -2,7 +2,7 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 set -gx EDITOR hx
 
 alias k kubectl
-alias cc /opt/homebrew/bin/claude
+alias cc claude
 
 # rancher desktop binaries: docker, kubectl, ...
 fish_add_path -a ~/.rd/bin
