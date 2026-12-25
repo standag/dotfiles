@@ -4,7 +4,7 @@ idiomatic_version_file_enable_tools = []
 [tools]
 awscli = { version = "latest", symlink_bins = "true" }
 bat = "latest"
-claude-code = "latest"
+claude-code = { version = "latest", auto_update = true }
 copilot = "latest"
 d2 = "latest"
 delta = "latest"
